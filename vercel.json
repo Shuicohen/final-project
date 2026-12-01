@@ -1,0 +1,8 @@
+{
+  "installCommand": "cd backend/frontend && npm install",
+  "buildCommand": "cd backend/frontend && npm run build",
+  "outputDirectory": "backend/frontend/build",
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
